@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Team workshop in Edinburgh, before ICA 2027 (Glasgow)",
+    "due": "2027-06",
+    "status": "planned"
+  },
+  {
+    "title": "Preregistration lodged before the main experiment",
+    "due": "2027-12",
+    "status": "planned"
+  },
+  {
+    "title": "Synthesis workshop in Sydney (CAITG)",
+    "due": "2029-09",
+    "status": "planned"
+  },
+  {
+    "title": "Mastodon experimental platform released as open research tool",
+    "due": "2029-12",
+    "status": "planned"
+  }
+]

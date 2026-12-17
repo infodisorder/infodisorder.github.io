@@ -1,0 +1,19 @@
+title: "Information disorder, trust and voting"
+description: "ARC Discovery Project DP270101340 (2027–2029): how conflicting information on social media affects public trust and voting."
+url: "https://infodisorder.github.io"
+repository: "infodisorder/infodisorder.github.io"
+remote_theme: mmistakes/minimal-mistakes
+minimal_mistakes_skin: default
+markdown: kramdown
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-seo-tag
+  - jekyll-sitemap
+include: [_pages]
+exclude: [README.md, Gemfile, Gemfile.lock]
+footer:
+  links: []
+defaults:
+  - scope: { path: "" }
+    values: { layout: single, author_profile: false, share: false }

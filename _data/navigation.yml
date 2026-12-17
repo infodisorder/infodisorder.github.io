@@ -1,0 +1,7 @@
+main:
+  - title: "Project"
+    url: /
+  - title: "Team"
+    url: /team/
+  - title: "Outputs"
+    url: /outputs/
